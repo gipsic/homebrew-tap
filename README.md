@@ -25,4 +25,16 @@ claude-usage install-daemon      # background tracker, starts at login
 claude-usage serve --open        # http://127.0.0.1:4778
 ```
 
+## project-monitor
+
+Menu bar app that shows which project and which AI agent is using your CPU, RAM
+and disk, with Claude limits from claude-usage. Needs an Apple Silicon Mac with
+macOS 14 or later.
+
+```bash
+brew install --cask gipsic/tap/project-monitor
+```
+
+- Source and issues: <https://github.com/gipsic/project-monitor>
+
 MIT licensed, same as the tools it ships.
