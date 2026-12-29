@@ -1,6 +1,6 @@
 cask "project-monitor" do
-  version "1.6"
-  sha256 "b45b4c7dd75890939dc526a01e5caf1eed9effb394f0d296f116e5a5bba1695c"
+  version "1.7"
+  sha256 "c84d256852a35b5eda5f05b8e0138a20869accdb1e197529dee5f004f39f15c8"
 
   url "https://github.com/gipsic/project-monitor/releases/download/v#{version}/ProjectMonitor-#{version}.zip"
   name "Project Monitor"
